@@ -1,10 +1,10 @@
 {
-  "version": "nightly-20261229-592c55917d9e",
-  "tag": "nightly-20261229-592c55917d9e",
+  "version": "nightly-20261230-592c55917d9e",
+  "tag": "nightly-20261230-592c55917d9e",
   "commit": "592c55917d9eff4e0c52d46224712613dac1c9a8",
-  "build_date": "2026-12-29T11:46:44Z",
-  "run_id": "52513824241",
-  "run_number": "245",
+  "build_date": "2026-12-30T11:22:38Z",
+  "run_id": "52739597238",
+  "run_number": "246",
   "run_attempt": "1",
-  "release_url": "https://github.com/Schnitzel/proto-fleet/releases/tag/nightly-20261229-592c55917d9e"
+  "release_url": "https://github.com/Schnitzel/proto-fleet/releases/tag/nightly-20261230-592c55917d9e"
 }
